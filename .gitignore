@@ -1,0 +1,5 @@
+# Quartus build output and per-user workspace files
+db/
+incremental_db/
+output_files/
+*.qws
